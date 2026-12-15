@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Leia Norton",
+    "section": "",
+    "text": "I am currently a fourth-year undergraduate student at UCLA graduating in June 2027. I am majoring in Computational Biology and Statistics & Data Science with a minor in Biomedical Research.\nI will be joing the University of Pennsylvania Perelman School of Medicine as a PhD student in the department of Genomics & Computational Biology in August 2027.\nMy primary research focus is in the integration of the traditional “wet” and “dry” lab spaces, particularly in translational pediatric research. I have experience in large-scale omics data, machine learning for imaging, and snRNA-seq.\n\nNews\nPresented Oral Presentation on Carnosine Repletion in CAR-T Manufacturing at ABRCMS 2026\n\nAccepted PhD offer at University of Pennsylvania!"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download the PDF"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research & Projects",
+    "section": "",
+    "text": "Coregistration of Atomic Force Microscopy and Two-Photon Imaging\nDeveloped a machine learning algorithm to identify and segment different components of skeletal muscle. Informed construction of workflow to integrate two-photon and atomic force microscopy images. Programming force curve categorization algorithm to identify quantitative differences over muscle tissue.\n\n\n\nSingle Nucleus RNA Sequencing in Cerebral Palsy\nCreated a pipeline using Seurat with other RStudio packages to identify differentially expressed genes in Cerebral Palsy muscle tissue. Specifically compared contracted versus uncontracted tissues to identify composition and gene expression differences involved in the contracture process.\n\n\nCarnosine Repletion in CAR-T Manufacturing\nManufactured and maintained multiple CAR T cell lines, performing experiments on metabolite repletion effects in standard and chronic signaling models. Measured results using flow cytometry and long-term repeat tumor challenges."
+  }
+]

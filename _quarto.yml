@@ -1,19 +1,20 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "Leia Norton"
+  title: Leia Norton
   navbar:
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: About
+      - href: research.qmd
+      - href: cv.qmd
 
 format:
   html:
-    theme: Solar
-    css: styles.css
-    toc: true
+    theme: solar
+    css: styles/styles.css
+    toc: false
 
-editor: visual
-
+editor: source

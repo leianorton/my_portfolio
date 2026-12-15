@@ -1,9 +1,49 @@
 ---
-title: "Leia Norton"
+title: Leia Norton
+subtitle: |
+ | Undergraduate, UCLA
+ | she/her
+
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+  image: files/portrait_pic.jpg
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:leianorton@g.ucla.edu
+    - icon: github
+      text: Github
+      href: https://github.com/leianorton
+    - icon: linkedin
+      text: Linkedin
+      href: https://www.linkedin.com/in/leia-norton
+    - icon: person-vcard-fill
+      text: ORCID
+      href: https://orcid.org/0009-0008-3900-251X
+     
 ---
 
-I am Leia Norton. I am a fourth year undergraduate student at UCLA studying Computational Biology and Statistics. I will be pursuing a PhD in Genomics and Computational Biology at the University of Pennsylvania beginning August 2027.
+I am currently a fourth-year undergraduate student at UCLA graduating in June 2027. I am majoring in Computational Biology and Statistics & Data Science with a minor in Biomedical Research.
 
-```{r}
+I will be joing the University of Pennsylvania Perelman School of Medicine as a PhD student in the department of Genomics & Computational Biology in August 2027.
 
-```
+My primary research focus is in the integration of the traditional "wet" and "dry" lab spaces, particularly in translational pediatric research. I have experience in large-scale omics data, machine learning for imaging, and snRNA-seq.
+
+### News
+
+::: {.content-hidden unless-format="markdown"}
+news_update_start
+:::
+
+Presented Oral Presentation on Carnosine Repletion in CAR-T Manufacturing at ABRCMS 2026
+
+![](files/abrcms.jpg)
+
+Accepted PhD offer at University of Pennsylvania!
+
+::: {.content-hidden unless-format="markdown"}
+news_update_end
+:::
+

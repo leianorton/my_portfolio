@@ -1,0 +1,26 @@
+---
+title: Research & Projects
+format: html
+---
+
+# Coregistration of Atomic Force Microscopy and Two-Photon Imaging
+
+## Dr. Kristen Stearns, UCLA Department of Orthopaedic Surgery
+
+Developed a machine learning algorithm to identify and segment different components of skeletal muscle. Informed construction of workflow to integrate two-photon and atomic force microscopy images. Programming force curve categorization algorithm to identify quantitative differences over muscle tissue.
+
+![](files/aivia.png)
+
+# Single Nucleus RNA Sequencing in Cerebral Palsy
+
+## Dr. Kristen Stearns, UCLA Department of Orthopaedic Surgery
+
+Created a pipeline using Seurat with other RStudio packages to identify differentially expressed genes in Cerebral Palsy muscle tissue. Specifically compared contracted versus uncontracted tissues to identify composition and gene expression differences involved in the contracture process.
+
+# Carnosine Repletion in CAR-T Manufacturing
+
+## Dr. Roddy O'Connor, University of Pennsylvania Center for Cellular Immunotherapies
+
+Manufactured and maintained multiple CAR T cell lines, performing experiments on metabolite repletion effects in standard and chronic signaling models. Measured results using flow cytometry and long-term repeat tumor challenges.
+
+Analyzed various metabolomics datasets pertaining to CAR T-Cell efficacy in in-vitro and in-vivo models using MetaboAnalyst software and custom R modifications.
