@@ -25,6 +25,27 @@
     "href": "research.html",
     "title": "Research & Projects",
     "section": "",
-    "text": "Coregistration of Atomic Force Microscopy and Two-Photon Imaging\nDeveloped a machine learning algorithm to identify and segment different components of skeletal muscle. Informed construction of workflow to integrate two-photon and atomic force microscopy images. Programming force curve categorization algorithm to identify quantitative differences over muscle tissue.\n\n\n\nSingle Nucleus RNA Sequencing in Cerebral Palsy\nCreated a pipeline using Seurat with other RStudio packages to identify differentially expressed genes in Cerebral Palsy muscle tissue. Specifically compared contracted versus uncontracted tissues to identify composition and gene expression differences involved in the contracture process.\n\n\nCarnosine Repletion in CAR-T Manufacturing\nManufactured and maintained multiple CAR T cell lines, performing experiments on metabolite repletion effects in standard and chronic signaling models. Measured results using flow cytometry and long-term repeat tumor challenges."
+    "text": "Developed a machine learning algorithm to identify and segment different components of skeletal muscle. Informed construction of workflow to integrate two-photon and atomic force microscopy images. Programming force curve categorization algorithm to identify quantitative differences over muscle tissue."
+  },
+  {
+    "objectID": "research.html#dr.-kristen-stearns-ucla-department-of-orthopaedic-surgery",
+    "href": "research.html#dr.-kristen-stearns-ucla-department-of-orthopaedic-surgery",
+    "title": "Research & Projects",
+    "section": "",
+    "text": "Developed a machine learning algorithm to identify and segment different components of skeletal muscle. Informed construction of workflow to integrate two-photon and atomic force microscopy images. Programming force curve categorization algorithm to identify quantitative differences over muscle tissue."
+  },
+  {
+    "objectID": "research.html#dr.-kristen-stearns-ucla-department-of-orthopaedic-surgery-1",
+    "href": "research.html#dr.-kristen-stearns-ucla-department-of-orthopaedic-surgery-1",
+    "title": "Research & Projects",
+    "section": "Dr. Kristen Stearns, UCLA Department of Orthopaedic Surgery",
+    "text": "Dr. Kristen Stearns, UCLA Department of Orthopaedic Surgery\nCreated a pipeline using Seurat with other RStudio packages to identify differentially expressed genes in Cerebral Palsy muscle tissue. Specifically compared contracted versus uncontracted tissues to identify composition and gene expression differences involved in the contracture process."
+  },
+  {
+    "objectID": "research.html#dr.-roddy-oconnor-university-of-pennsylvania-center-for-cellular-immunotherapies",
+    "href": "research.html#dr.-roddy-oconnor-university-of-pennsylvania-center-for-cellular-immunotherapies",
+    "title": "Research & Projects",
+    "section": "Dr. Roddy O’Connor, University of Pennsylvania Center for Cellular Immunotherapies",
+    "text": "Dr. Roddy O’Connor, University of Pennsylvania Center for Cellular Immunotherapies\nManufactured and maintained multiple CAR T cell lines, performing experiments on metabolite repletion effects in standard and chronic signaling models. Measured results using flow cytometry and long-term repeat tumor challenges.\nAnalyzed various metabolomics datasets pertaining to CAR T-Cell efficacy in in-vitro and in-vivo models using MetaboAnalyst software and custom R modifications."
   }
 ]

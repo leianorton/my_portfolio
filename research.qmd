@@ -1,6 +1,5 @@
 ---
 title: Research & Projects
-format: html
 ---
 
 # Coregistration of Atomic Force Microscopy and Two-Photon Imaging
